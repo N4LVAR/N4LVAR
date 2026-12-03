@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 112" role="img" aria-labelledby="title desc">
+  <title id="title">Languages in Dynamic Pricing Engine</title>
+  <desc id="desc">GitHub language shares at commit a25e687. JavaScript 41.4 percent, Python 31.2 percent, CSS 26.3 percent, and HTML 1.1 percent.</desc>
+  <defs><clipPath id="bar"><rect x="29" y="25" width="902" height="16" rx="8"/></clipPath></defs>
+  <rect x="1" y="1" width="958" height="110" rx="14" fill="#101f2a" stroke="#344851"/>
+  <g clip-path="url(#bar)"><path d="M29 25h373.43v16H29z" fill="#ff9958"/><path d="M402.43 25h281.42v16H402.43z" fill="#55c1ba"/><path d="M683.85 25h237.23v16H683.85z" fill="#ada4e8"/><path d="M921.08 25H931v16h-9.92z" fill="#f4dc9e"/></g>
+  <g font-family="system-ui, sans-serif" font-size="21" fill="#fff3da">
+    <circle cx="36" cy="78" r="6" fill="#ff9958"/><text x="52" y="85">JavaScript 41.4%</text>
+    <circle cx="325" cy="78" r="6" fill="#55c1ba"/><text x="341" y="85">Python 31.2%</text>
+    <circle cx="565" cy="78" r="6" fill="#ada4e8"/><text x="581" y="85">CSS 26.3%</text>
+    <circle cx="784" cy="78" r="6" fill="#f4dc9e"/><text x="800" y="85">HTML 1.1%</text>
+  </g>
+</svg>

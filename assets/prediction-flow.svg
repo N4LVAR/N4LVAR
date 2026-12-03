@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 145" role="img" aria-labelledby="title desc">
+  <title id="title">From a shopping scenario to a purchase estimate</title>
+  <desc id="desc">A React form sends 17 inputs to a Django API. The XGBoost model estimates a purchase amount and the interface displays it in US dollars and rupees.</desc>
+  <style>
+    .label { font: 700 24px system-ui, sans-serif; fill: #fff3da }
+    .detail { font: 15px system-ui, sans-serif; fill: #b8cbd1 }
+    .icon { stroke: #ff9859; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round }
+    .signal { fill: #ff9a59; animation: travel 5s ease-in-out infinite }
+    @keyframes travel { 0%,12% { transform: translateX(0) } 34% { transform: translateX(235px) } 61% { transform: translateX(470px) } 85%,100% { transform: translateX(705px) } }
+    @media (prefers-reduced-motion: reduce) { .signal { animation: none } }
+  </style>
+  <rect x="1" y="1" width="958" height="143" rx="14" fill="#101f2a" stroke="#344851"/>
+  <path d="M121 43H826" stroke="#55828a" stroke-width="2" stroke-dasharray="4 7"/>
+  <circle class="signal" cx="121" cy="43" r="5"/>
+  <g fill="#142a34" stroke="#4a7379" stroke-width="1.5">
+    <circle cx="121" cy="43" r="23"/><circle cx="356" cy="43" r="23"/>
+    <circle cx="591" cy="43" r="23"/><circle cx="826" cy="43" r="23"/>
+  </g>
+  <g class="icon">
+    <path d="M109 36h24v15h-24z M109 40h24 M113 45h5"/>
+    <path d="m350 37-6 6 6 6m12-12 6 6-6 6m-4-14-4 16"/>
+    <path d="m584 37 13 6-13 6m0-12v12"/>
+    <circle cx="584" cy="37" r="2.6" fill="#142a34"/><circle cx="597" cy="43" r="2.6" fill="#142a34"/><circle cx="584" cy="49" r="2.6" fill="#142a34"/>
+    <path d="M816 32h20v22l-3-2-3 2-4-2-4 2-3-2-3 2z M821 38h10 M821 43h10 M821 48h6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="121" y="99" class="label">React form</text><text x="121" y="124" class="detail">17 shopping details</text>
+    <text x="356" y="99" class="label">Django API</text><text x="356" y="124" class="detail">Prediction request</text>
+    <text x="591" y="99" class="label">XGBoost</text><text x="591" y="124" class="detail">Trained regressor</text>
+    <text x="826" y="99" class="label">Estimate</text><text x="826" y="124" class="detail">USD and INR</text>
+  </g>
+</svg>
